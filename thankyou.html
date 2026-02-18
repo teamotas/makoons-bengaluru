@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Title -->
+  <title>Makoons | Bengaluru</title>
+
+  <!-- Favicon -->
+  <!-- <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico"> -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+  <!-- Font-Awesome CSS -->
+  <link rel="stylesheet" href="css/all.min.css">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+  <!-- Magnific-Popup CSS -->
+  <link rel="stylesheet" href="css/magnific-popup.css">
+
+  <!-- Animation -->
+  <link rel="stylesheet" href="css/aos.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet"  href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+.footers {
+    padding: 120px 20px 20px;
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    border-bottom: 1px solid #D2D2D2;
+    background: var(--kidearn-gray, #FAF5F2);
+    border-top: 1px solid #D2D2D2;
+    margin-top: 90px;
+}
+
+.footers .img-class {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+    gap: 20px; /* Space between items */
+    padding: 0;
+    margin-top: 20px;
+}
+
+.footers img {
+    width: 150px; /* Smaller default size */
+    height: auto;
+    mix-blend-mode: multiply;
+    transition: transform 0.3s ease; /* Smooth image scaling on hover */
+}
+
+.footers img:hover {
+    transform: scale(1.1); /* Slightly enlarge image on hover */
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .footers img {
+        width: 180px; /* Increase image size for medium screens */
+    }
+}
+
+@media (min-width: 1024px) {
+    .footers img {
+        width: 200px; /* Increase image size for larger screens */
+    }
+}
+
+@media (max-width: 767px) {
+    .footers .img-class {
+        flex-direction: column; /* Stack images vertically on small screens */
+        gap: 15px; /* Adjust gap for smaller screens */
+    }
+
+    .footers img {
+        width: 100px; /* Reduce image size for smaller screens */
+    }
+}
+
+
+
+
+.benefits {
+    background-color: var(--grey);
+    padding: 50px 20px;
+    text-align: center;
+    /* border-radius: 20px; */
+    box-shadow: var(--box-shadow);
+}
+
+.benefits h1.heading {
+    /* font-size: 2.5em; */
+    color: var(--dark-purple);
+    margin-bottom: 10px;
+    text-shadow: var(--text-shadow);
+}
+
+.benefits h1.heading span {
+    color: var(--pink);
+}
+
+.benefits p {
+    font-size: 1.2em;
+    color: var(--grey);
+    margin-bottom: 40px;
+    display: none;
+}
+
+.benefits-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.benefit-item {
+    width: 150px;
+    text-align: center;
+    background-color: var(--light-background);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.benefit-item:nth-child(1) {
+    background-color: var(--purple);
+}
+
+.benefit-item:nth-child(2) {
+    background-color: var(--green);
+}
+
+.benefit-item:nth-child(3) {
+    background-color: var(--coral);
+}
+
+.benefit-item:nth-child(4) {
+    background-color: var(--blue);
+}
+
+.benefit-item:nth-child(5) {
+    background-color: var(--pink);
+}
+
+.benefit-item:nth-child(6) {
+    background-color: var(--yellow);
+}
+
+.benefit-item:hover {
+    transform: translateY(-10px);
+}
+
+.benefit-item img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    filter: invert(100%); /* Makes the white icons black */
+}
+
+.benefit-item h3 {
+    font-size: 1.5em;
+    color: var(--white);
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .benefit-item {
+        width: 120px;
+    }
+}
+
+
+.methodology {
+    background-color: var(--green);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.methodology p {
+    font-size: 1.9em;
+    color: var(--grey);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 2;
+    
+}
+
+.methodology-container {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.methodology-item {
+    background-color: var(--brown);
+    padding: 30px 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    text-align: left;
+    transition: transform 0.3s ease-in-out;
+    position: relative;
+}
+
+.methodology-item:hover {
+    transform: translateY(-10px);
+}
+
+.methodology-item .icon-container {
+    width: 60px;
+    height: 60px;
+    background-color: var(--pink);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    box-shadow: var(--box-shadow);
+    transition: background-color 0.3s ease-in-out;
+    display: none;
+}
+
+.methodology-item .icon-container img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+.methodology-item:hover .icon-container {
+    background-color: var(--yellow);
+}
+
+.methodology-item h3 {
+    font-size: 2.3em;
+    color: var(--purple);
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: var(--text-shadow);
+    margin: 10px;
+}
+
+.methodology-item p, .methodology-item ul {
+    font-size: 1.4em;
+    color: var(--grey);
+    line-height: 1.5;
+    display: block;
+}
+
+.methodology-item ul {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+.methodology-item li {
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+@media (max-width: 768px) {
+    .methodology-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .methodology-item {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 20px;
+    }
+}
+
+.cta-button {
+    background-color: var(--green);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1em;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: var(--box-shadow);
+}
+
+.cta-button:hover {
+    background-color: var(--dark-purple);
+}
+.phones {
+      position: fixed;
+      left: 30px;
+      bottom: 120px;
+      display: flex;
+      width: 34px;
+      height: 74px;
+      align-items: center;
+      justify-content: center;
+      transition: 0.5s;
+      z-index: 99;
+    }
+
+    .whatsapp {
+      position: fixed;
+      left: 30px;
+      bottom: 30px;
+      display: flex;
+      width: 50px;
+      height: 50px;
+      align-items: center;
+      justify-content: center;
+      transition: 0.5s;
+      z-index: 99;
+    }
+    .phones img, .whatsapp img {
+      max-height: 200px;
+      width: 100px;
+      object-fit: cover;
+    }
+
+    .phones-img {
+      width: 100px;
+      height: 150%; /* Ensure height is controlled too */
+      object-fit: cover;
+    }
+
+    .whatsapp-img {
+      width: 100px;
+      height: 150%; /* Ensure height is controlled too */
+      object-fit: cover;
+    }
+
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11127357473">
+</script>
+<script>
+  gtag('config', 'AW-11127357473');
+</script>
+</head>
+<body>
+
+  <!-- ==================== Scroll-Top Area (Start) ==================== -->
+  <a href="" class="scroll-top">
+    <i class="fas fa-angle-up"></i>
+  </a>
+  <a href="tel:8951893121" class="border-3 border-primary phones">
+    <img src="./images/bang_images/call.gif"  class="phones-img">
+  </a>
+  <a href="https://wa.me/8951893121" class="border-3 border-primary whatsapp">
+    <img src="./images/bang_images/whatsapp.gif" class="whatsapp-img">
+  </a>
+  <!-- ==================== Scroll-Top Area (End) ==================== -->
+  
+  <!-- ==================== Header Area (Start) ==================== -->
+  <header class="header">
+
+    <!-- Logo -->
+    <a class="logo" href="index.html">
+        <img src="images/logoo.png" alt="logo">
+    </a>
+
+    <!-- Navigation menu -->
+    <nav class="navbar">
+        <a href="index.html">home</a>
+        <a href="index.html#about">about</a>
+        <a href="index.html#programs">programs</a>
+        <a href="index.html#gallery">gallery</a>
+        <a href="index.html#testimonials">testimonials</a>
+        <a href="index.html#contact">contact</a>
+    </nav>
+    <!-- Hamburger menu icon -->
+    <i class="fas fa-bars" id="menu-btn"></i>
+
+  </header>
+
+  <!-- ==================== Header Area (End) ==================== -->
+
+  <section class="thanks">
+    <div class="container d-flex justify-content-center align-items-center p-5">
+        <div class="text-center col-12 col-md-8 col-lg-6">
+            <img class="img-fluid mb-4" src="images/thankyou.jpg" alt="Thank You">
+            <p style="font-size:18px; margin-top:25px;">Thank you for providing us with the valuable inputs. We will get in touch with you shortly.</p>
+            <a href="index.html" class="btn btn-primary" style="font-size:2rem">Home</a>
+        </div>
+    </div>
+</section>
+  <!-- ==================== Contact Area (Start) ==================== -->
+  
+  <!-- ==================== Contact Area (End) ==================== -->
+
+  <!-- ==================== Footer Area (Start) ==================== -->
+  <footer class="footer">
+
+    <div class="box-container">
+
+      <!-- About Description -->
+      <div class="footer-item">
+        <h2>about us</h2>
+        <span class="design"></span>
+        <p>Premier early education center in Bengaluru, nurturing curiosity and holistic growth in young minds.</p>
+            <div class="social">
+              <a href="https://www.facebook.com/Makoonsbengaluruulsoor"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://x.com/MakoonsB"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://www.instagram.com/makoonsplayschool"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/makoons-play-school"><i class="fab fa-linkedin"></i></a>
+              <a href="https://youtube.com/makoonsplayschool " target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+      </div>
+
+      <!-- Contact Information Section -->
+      <div class="footer-item">
+        <h2>get in touch</h2>
+        <span class="design"></span>
+        <div class="info">
+           
+            <a href="tel:+918951893121"> <p><i class="phone fas fa-phone"></i><span>+91 8951-893-121</span></p></a>
+            <a href="mailto:Bengaluru.ulsoor@makoons.com"><p><i class="envelope fas fa-envelope"></i><span class="gmail">Bengaluru.ulsoor@makoons.com</span></p></a>
+            <a href="https://maps.app.goo.gl/8qnGVnsPzhjXaMnQA"><p><i class="address fas fa-map"></i><span>No.37/10, Yellappa Chetty Layout, Ulsoor Road, Bangalore, Karnataka-560042</span></p></a>
+        </div>
+      </div>
+
+      <!-- Quick Links Section -->
+      <div class="footer-item">
+        <h2>quick links</h2>
+        <span class="design"></span>
+        <div class="links">
+          <a href="#home"><i class="fas fa-angle-right"></i>home</a>
+          <a href="#about"><i class="fas fa-angle-right"></i>about</a>
+          <!-- <a href="#classes"><i class="fas fa-angle-right"></i>classes</a> -->
+          <a href="#gallery"><i class="fas fa-angle-right"></i>gallery</a>
+          <a href="#programs"><i class="fas fa-angle-right"></i>programs</a>
+          <!-- <a href="#pricing"><i class="fas fa-angle-right"></i>pricing</a> -->
+          <!-- <a href="#testimonials"><i class="fas fa-angle-right"></i>testimonials</a> -->
+          <a href="#contact"><i class="fas fa-angle-right"></i>contact</a>
+        </div>
+      </div>
+
+      <!-- Our Gallery -->
+      <div class="footer-item">
+        <h2>gallery</h2>
+        <span class="design"></span>
+        <div class="footer-gallery">
+          <a href="./images/bang_images/9.jpg">
+            <img src="./images/bang_images/9.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/sports/WhatsApp Image 2024-08-26 at 18.07.54_a747af77.jpg">
+            <img src="./images/bang_images/sports/WhatsApp Image 2024-08-26 at 18.07.54_a747af77.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/sports/IMG-20240826-WA0012.jpg">
+            <img src="./images/bang_images/sports/IMG-20240826-WA0012.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/classes/IMG-20240826-WA0060.jpg">
+            <img src="./images/bang_images/classes/IMG-20240826-WA0060.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/programs/Nursery.jpg">
+            <img src="./images/bang_images/programs/Nursery.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/classes/IMG-20240826-WA0027.jpg">
+            <img src="./images/bang_images/classes/IMG-20240826-WA0027.jpg" alt="Gallery-Image">
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright Information & Links -->
+    <div class="content">
+      <p>designed by <a href="https://webiantdigitalindia.com/"><span>Webiant Digital India</span></a> | all rights reserved</p>
+      <!-- <div class="link">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#gallery">gallery</a>
+        <a href="#team">team</a>
+        <a href="#contact">contact</a>
+      </div> -->
+    </div>
+
+  </footer>
+  <!-- ==================== Footer Area (End) ==================== -->
+
+  <!-- JQuery -->
+  <script src="js/jquery.min.js"></script>
+
+  <!-- SWIPER JS -->
+  <script src="js/swiper-bundle.min.js"></script>
+
+  <!-- Magnific-Popup JS -->
+  <script src="js/magnific-popup.min.js"></script>
+
+  <!-- Animation -->
+  <script src="js/aos.js"></script>
+
+
+  <!-- Custom Script Files -->
+  <script src="js/script.js"></script> <!-- Custom main script for your website -->
+  <script src="js/scroll-spy.js"></script> <!-- Scroll-spy functionality for navigation elements -->
+  <script src="js/home-slider.js"></script> <!-- Script for the home page slider or slideshow -->
+  <script src="js/gallery.js"></script> <!-- Script for gallery functionality -->
+  <script src="js/counter-up.js"></script> <!-- Script for counting up numbers, e.g., statistics -->
+  <script src="js/testi-slider.js"></script> <!-- Script for testimonial slider -->
+  <script src="js/faqs.js"></script> <!-- Script for managing FAQ Accordion -->
+
+
+
+  <!-- ==================== Custom Script ==================== -->
+
+  <!-- Contact-Form Script -->
+  <script>
+      jQuery('#contact-form').on('submit',function(e){
+      jQuery('#contact-form #msg').html('');
+      jQuery('#contact-form #submit').html('Please wait');
+      jQuery('#contact-form #submit').attr('disabled',true);
+      jQuery.ajax({
+          url:'assets/php/submit.php',
+          type:'post',
+          data:jQuery('#contact-form').serialize(),
+          success:function(result){
+              jQuery('#contact-form #msg').html(result);
+              jQuery('#contact-form #submit').html('Submit');
+              jQuery('#contact-form #submit').attr('disabled',false);
+              jQuery('#contact-form')[0].reset();
+          }
+      });
+      e.preventDefault();
+      });
+  </script>
+
+  <!-- INITIALIZING AOS -->
+  <script>
+    AOS.init({
+        delay: 400,
+        duration: 1000
+    })
+  </script>
+
+ 
+</body>
+</html>

@@ -1,0 +1,2034 @@
+/* Table of Contents
+----------------------------------
+
+0- Global CSS
+1- Heading CSS 
+2- Button CSS 
+3- Logo Area CSS
+4- Header Area CSS
+5- Home Area CSS
+6- About Area CSS
+7- Classes Area CSS
+8- Gallery Area CSS
+9- Counter Area CSS
+10- Programs Area CSS
+11- Pricing Area CSS
+12- Team Area CSS
+13- Testimonials Area CSS
+14- FAQs Area CSS
+15- Blog Area CSS
+16- Contact Area CSS 
+17- Footer Area CSS
+18- Scroll-Top Area CSS
+
+*/
+
+
+
+/*--------------------- 0- Global CSS (Start) ---------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&display=swap');
+
+:root{
+    --dark-purple: #610C63;
+    --purple: #937DC2;
+    --green: #1CD6CE;
+    --Darkgreen: #26A96C;
+    --pink: #F675A8;
+    --brown: #FFC090;
+    --coral: #F87575;
+    --yellow: #F1D904;
+    --blue: #1FADFF;
+    --black: #000;
+    --white: #fff;
+    --grey: #666;
+    --box-shadow: 2px 1px 8px -3px rgba(0, 0, 0, 0.2);
+    --text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+    --border-radius: 94% 6% 92% 8% / 9% 94% 6% 91%;
+}
+
+*{
+    font-family: 'Lato', sans-serif;
+    margin:0;
+    padding:0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    outline:none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    -webkit-transition: all 0.2s linear;
+    -moz-transition: all 0.2s linear;
+    -o-transition: all 0.2s linear;
+    transition: all 0.2s linear;
+}
+
+*::selection{
+    color: var(--white);
+    background-color: var(--purple);
+}
+
+html{
+    font-size: 62.6%;
+    overflow-x: hidden;
+    scroll-padding-top: 5rem;
+    scroll-behavior: smooth;
+}
+   
+html::-webkit-scrollbar{
+    width: 0.8rem;
+}
+
+html::-webkit-scrollbar-track {
+    background: var(--dark-purple);
+}
+
+html::-webkit-scrollbar-thumb {
+    background: var(--pink);
+    border-radius: 0.5rem;
+}
+
+section{
+    padding: 2rem 5%;
+}
+
+.about,
+.programs,
+.testimonial,
+.contact
+{
+    -webkit-animation:background1 4s linear infinite;
+            animation:background1 4s linear infinite;
+}
+
+@-webkit-keyframes background1 {
+    0%,100%   {
+        background: url(../images/backgrounds/2.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    33%   {
+        background: url(../images/backgrounds/3.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    66%   {
+        background: url(../images/backgrounds/1.svg);
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+@keyframes background1 {
+    0%,100%   {
+        background: url(../images/backgrounds/2.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    33%   {
+        background: url(../images/backgrounds/3.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    66%   {
+        background: url(../images/backgrounds/1.svg);
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+.gallery,
+.team,
+.blogs
+{
+    -webkit-animation:background2 4s linear infinite;
+            animation:background2 4s linear infinite;
+}
+  
+@-webkit-keyframes background2 {
+    0%, 100% {
+        background: url(../images/backgrounds/5.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    33%   {
+    background: url(../images/backgrounds/6.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    66%   {
+    background: url(../images/backgrounds/4.svg);
+    background-size: cover;
+    background-position: center;
+    }
+}
+
+@keyframes background2 {
+    0%, 100% {
+        background: url(../images/backgrounds/5.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    33%   {
+    background: url(../images/backgrounds/6.svg);
+        background-size: cover;
+        background-position: center;
+    }
+    66%   {
+    background: url(../images/backgrounds/4.svg);
+    background-size: cover;
+    background-position: center;
+    }
+}
+
+.swiper-pagination-bullet{
+    height: 1rem;
+    width: 3rem;
+    border-radius : 50rem;
+    background: var(--pink);
+    opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active{
+    width: 6rem;
+    background-color: var(--dark-purple);
+    opacity: 0.9;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/*--------------------- 0- Global CSS (End) ---------------------*/
+
+
+
+/*--------------------- 1- Heading CSS (Start) ---------------------*/
+.heading{
+    font-family: 'DynaPuff', cursive;
+    font-size: 5rem;
+    text-align: center;
+    margin: 0rem auto;
+    margin-bottom: 2rem;
+    color: var(--dark-purple);
+}
+
+.heading span{
+    font-family: 'DynaPuff', cursive;
+    color: var(--pink);
+}
+
+/*--------------------- 1- Heading CSS (End) ---------------------*/
+
+
+
+/*--------------------- 2- Button CSS (Start) ---------------------*/
+.btn{
+    display: inline-block;
+    color: var(--white);
+    background: -webkit-linear-gradient(left, var(--pink), var(--purple));
+    background:         linear-gradient(to right, var(--pink), var(--purple));
+    font-family: Trebuchet MS;
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 1.2rem 2rem;
+    border-radius: var(--border-radius);
+}
+
+.btn:hover{
+    cursor: pointer;
+    background: -webkit-linear-gradient(left,#f782b1 , #9c8cc0);
+    background:         linear-gradient(to right,#f782b1 , #9c8cc0);
+    -webkit-transform: scale(0.95);
+            transform: scale(0.95);
+}
+
+/*--------------------- 2- Button CSS (End) ---------------------*/
+
+
+
+/*--------------------- 3- Logo Area CSS (Start) ---------------------*/
+.logo{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;  
+    gap: 0.5rem;
+}
+        
+.logo img{
+    width: 139px;
+    height: 73px;
+}
+
+.logo h3{
+    font-family: 'DynaPuff', cursive;
+    color: var(--dark-purple);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/*--------------------- 3- Logo Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 4- Header Area CSS (Start) ---------------------*/
+.header{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 2rem 5%;
+    background: var(--white);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.header.sticky {
+    padding: 1rem 5%;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+}
+
+.header .navbar a{
+    display: inline-block;
+    padding: 0.5rem 0.9rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--dark-purple)
+}
+
+.header .navbar a:hover,
+.header .navbar a.active{
+    color:var(--pink);
+}
+
+.header #menu-btn{
+    font-size: 2.4rem;
+    color: var(--dark-purple);
+    cursor: pointer;
+    display: none;
+}
+
+/*--------------------- 4- Header Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 5- Home Area CSS (Start) ---------------------*/
+.home{
+    padding: 0;
+    position: relative;
+}
+
+.home-slider{
+    position: relative; 
+    overflow: hidden;
+}
+
+.home-slider .swiper-button-next,
+.home-slider .swiper-button-prev{
+    background-color: var(--pink);
+    color: var(--white);
+    font-size: 1rem;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+}
+
+.home-slider .swiper-button-next::after,
+.home-slider .swiper-button-prev::after {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--white);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.home-slider .swiper-button-next:hover,
+.home-slider .swiper-button-prev:hover {
+    color: var(--white);
+    background-color: var(--dark-purple);
+}
+
+.home-item{
+    height: 70rem;
+}
+        
+.home-item .content{ 
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.home-item .content .text{
+    text-align: left;
+    width: 60rem;
+    padding: 3rem 4rem;
+    margin: 0rem 10%;
+    margin-top: 4rem;
+    border: 0.5rem solid var(--white);
+    border-radius: var(--border-radius);
+    background: -webkit-linear-gradient(rgba(193, 83, 184, 0.4),rgba(73, 173, 189, 0.4));
+    background:         linear-gradient(rgba(193, 83, 184, 0.4),rgba(73, 173, 189, 0.4));
+}
+
+.home .content h2{
+    font-family: 'DynaPuff', cursive;
+    font-size: 5rem;
+    color: var(--pink);
+    text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.5);
+    padding-bottom: 1rem;
+}
+
+.home .content p{
+    color: var(--white);
+    font-size: 1.7rem;
+    line-height: 1.6;
+    padding-bottom: 2rem;
+}
+
+/*--------------------- 5- Home Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 6- About Area CSS (Start) ---------------------*/
+.about .box-container{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;  
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.about .image{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+    height: 45rem;
+}
+
+.about .image img{
+    -webkit-animation: aboutImage 8s linear infinite;
+            animation: aboutImage 8s linear infinite;
+}
+
+@-webkit-keyframes aboutImage {
+    0%, 100%{
+        -webkit-transform: scale(.95);
+                transform: scale(.95);
+        border-radius: var(--border-radius);
+    }
+    50%{
+        -webkit-transform: scale(.9);
+                transform: scale(.9);
+        border-radius: 8% 92% 8% 92% / 92% 6% 94% 8%;
+    }
+}
+
+@keyframes aboutImage {
+    0%, 100%{
+        -webkit-transform: scale(.95);
+                transform: scale(.95);
+        border-radius: var(--border-radius);
+    }
+    50%{
+        -webkit-transform: scale(.9);
+                transform: scale(.9);
+        border-radius: 8% 92% 8% 92% / 92% 6% 94% 8%;
+    }
+}
+
+.about .content{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+}
+
+.about .content h2{
+    font-family: 'DynaPuff', cursive;
+    color: var(--pink);
+    font-size: 4rem;
+    letter-spacing: 0.1rem;
+    padding-bottom: 2rem;
+}
+
+.about .content p{
+    color: var(--grey);
+    font-size: 1.6rem;
+    line-height: 1.8;
+    padding-bottom: 1rem;
+}
+
+.about .content .btn{
+    margin-top: 1rem;
+}
+
+/*--------------------- 6- About Area CSS (End) ------------------------*/
+
+
+
+/*--------------------- 7- Classes Area CSS (Start) ------------------------*/
+.classes .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(33rem, 1fr));
+    gap: 2rem;
+}
+
+.class-item{
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.class-item .image{
+    height: 20rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.class-item .image .price{
+    position: absolute;
+    bottom: 0;
+    right: 25%;
+    -webkit-transform: translate(50%, 50%);
+            transform: translate(50%, 50%);
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    font-size: 2rem;
+    font-weight: 500;
+    padding: 1.5rem;
+    color: var(--white);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+                -ms-grid-row-align: flex-start;
+            align-items: flex-start;
+    font-family: 'DynaPuff', cursive;
+}
+
+.class-item.first .image .price{
+    background-color: var(--Darkgreen);
+}
+
+.class-item.second .image .price{
+    background-color: var(--pink);
+}
+
+.class-item.third .image .price{
+    background-color: var(--purple);
+}
+
+.class-item.fourth .image .price{
+    background-color: var(--yellow);
+}
+
+.class-item.fifth .image .price{
+    background-color: var(--blue);
+}
+
+.class-item.sixth .image .price{
+    background-color: var(--coral);
+}
+
+.class-item .content{
+    position: relative;
+    padding: 1.5rem 2rem;
+}
+
+.class-item .content h4{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 400;
+    padding: 1rem 0;
+    font-family: 'DynaPuff', cursive;
+}
+
+.class-item.first .content h4{
+    color: var(--Darkgreen);
+}
+
+.class-item.second .content h4{
+    color: var(--pink);
+}
+
+.class-item.third .content h4{
+    color: var(--purple);
+}
+
+.class-item.fourth .content h4{
+    color: var(--yellow);
+}
+
+.class-item.fifth .content h4{
+    color: var(--blue);
+}
+
+.class-item.sixth .content h4{
+    color: var(--coral);
+}
+
+.class-item p{
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+.class-item .details{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.class-item .details h6{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 5rem;
+        flex: 1 1 5rem;
+    padding: 2rem 1rem;
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--white);
+    border-right: 0.2rem solid var(--white);
+}
+
+.class-item .details:last-child h6{
+    border: none;
+}
+
+.class-item.first .details h6{
+    background-color: var(--Darkgreen);
+}
+
+.class-item.second .details h6{
+    background-color: var(--pink);
+}
+
+.class-item.third .details h6{
+    background-color: var(--purple);
+}
+
+.class-item.fourth .details h6{
+    background-color: var(--yellow);
+}
+
+.class-item.fifth .details h6{
+    background-color: var(--blue);
+}
+
+.class-item.sixth .details h6{
+    background-color: var(--coral);
+}
+
+/*--------------------- 7- Classes Area CSS (End) ------------------------*/
+
+
+
+/*--------------------- 8- Gallery Area CSS (Start) ---------------------*/
+.gallery .controls{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    list-style-type: none;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.gallery .controls .button{
+    padding: 1rem 2.5rem;
+    font-size: 2rem;
+    border-radius: var(--border-radius);
+    color: var(--black);
+    border: 0.15rem solid var(--black);
+}
+
+.gallery .controls .button:hover,
+.gallery .controls .button.active{
+    cursor: pointer;
+    color: var(--white);
+    background-color: var(--black);
+}
+
+.gallery .controls .button.meal{
+    color: var(--pink);
+    border-color: var(--pink);
+}
+
+.gallery .controls .button.meal:hover,
+.gallery .controls .button.meal.active{
+    cursor: pointer;
+    color: var(--white);
+    background-color: var(--pink);
+}
+
+.gallery .controls .button.class{
+    color: var(--purple);
+    border-color: var(--purple);
+}
+
+.gallery .controls .button.class:hover,
+.gallery .controls .button.class.active{
+    cursor: pointer;
+    color: var(--white);
+    background-color: var(--purple);
+}
+
+.gallery .controls .button.sport{
+    color: var(--brown);
+    border-color: var(--brown);
+}
+
+.gallery .controls .button.sport:hover,
+.gallery .controls .button.sport.active{
+    cursor: pointer;
+    color: var(--white);
+    background-color: var(--brown);
+}
+
+.gallery .box-container{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem 0; 
+}
+
+.gallery-item{
+    height: 25rem;
+    position: relative;
+    overflow: hidden;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border-radius: 96% 4% 97% 3% / 3% 97% 3% 97%;
+}
+
+.gallery-item.two{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+}
+
+.gallery-item.three{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 33rem;
+        flex: 1 1 33rem;
+}
+
+.gallery-item::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0.8;
+    -webkit-transition: all 0.25s;
+    -moz-transition: all 0.25s;
+    -o-transition: all 0.25s;
+    transition: all 0.25s;
+    transition-delay: 0.25s;
+    -webkit-transform: translateY(100%);
+            transform: translateY(100%);
+    z-index: 1;
+}
+
+.gallery-item.meals::before{
+    background: var(--pink);
+}
+
+.gallery-item.classes::before{
+    background: var(--purple);
+}
+
+.gallery-item.sports::before{
+    background: var(--brown);
+}
+
+.gallery-item img{
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -o-transition: all 0.5s;
+    transition: all 0.5s;
+}
+
+.gallery-item .content{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-transition: all 0.25s;
+    -moz-transition: all 0.25s;
+    -o-transition: all 0.25s;
+    transition: all 0.25s;
+    -webkit-transform: translateY(-2rem);
+            transform: translateY(-2rem);
+    opacity: 0;
+    z-index: 2;
+}
+
+.gallery-item .content h4{
+    font-family: 'DynaPuff', cursive;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--white);
+    padding-top: 2rem;
+}
+
+.gallery-item .content p{
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--white);
+    padding-top: 0.5rem;
+}
+
+.gallery-item .content a{
+    display: inline-block;
+    height: 4rem;
+    width: 4rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    font-size: 2rem;
+    color: var(--dark-purple);
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+}
+
+.gallery-item .content a:hover{
+    background-color: var(--dark-purple);
+    color: var(--white);
+    cursor: pointer;
+}
+
+.gallery-item:hover::before{
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    transition-delay: 0s;
+}
+
+.gallery-item:hover .content{
+    opacity: 1;
+    transition-delay: 0.3s;
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+}
+
+/*--------------------- 8- Gallery Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 9- Counter Area CSS (Start) ---------------------*/
+.counting{
+    border-top: 0.5rem dashed var(--pink);
+    border-bottom: 0.5rem dashed var(--purple);
+    width: 100%;
+    padding: 4rem 5%;
+    margin: 1rem 0;
+    min-height: 15rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 4rem;
+    background: -webkit-linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.7)), url("/assets/images/Counter/Counter.jpg");
+    background:         linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.7)), url("/assets/images/Counter/Counter.jpg"); 
+    background-position: center; 
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.counting .box{
+    position: relative;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 25rem;
+        flex: 1 1 25rem;
+    text-align: center;
+    padding: 2rem;
+    border: 0.2rem solid var(--white);
+    border-radius: var(--border-radius);
+}
+
+.counting .box.one{
+    border-color: var(--pink);
+}
+
+.counting .box.two{
+    border-color: var(--green);
+}
+
+.counting .box.three{
+    border-color: var(--purple);
+}
+
+.counting .box.four{
+    border-color: var(--brown);
+}
+
+.counting .box:before,
+.counting .box::after{
+    content:"";
+    position: absolute;
+    top: -7%;
+    background: var(--white);
+    width: 0.5rem;
+    height: 2.5rem;
+}
+
+.counting .box:before{
+    left: 25%;
+}
+
+.counting .box::after{
+    left: 75%;
+}
+
+.counting .one:before,
+.counting .one::after{
+    background: var(--pink);
+}
+
+.counting .two:before,
+.counting .two::after{
+    background: var(--green);
+}
+
+.counting .three:before,
+.counting .three::after{
+    background: var(--purple);
+}
+
+.counting .four:before,
+.counting .four::after{
+    background: var(--brown);
+}
+
+.counting .box i{
+    color: var(--white);
+    font-size: 6rem;
+    width: 6rem;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+.counting .one i{
+    color: var(--pink);
+}
+
+.counting .two i{
+    color: var(--green);
+}
+
+.counting .three i{
+    color: var(--purple);
+}
+
+.counting .four i{
+    color: var(--brown);
+}
+
+.counting .box .count{
+    color: var(--white);
+    font-size: 3rem;
+}
+
+.counting .box p{
+    text-align: center;
+    background: var(--grey);
+    margin: 1rem auto;
+    width: 3.5rem;
+    height: 0.2rem;
+}
+
+.counting .box h3{
+    color: var(--white);
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+/*--------------------- 9- Counter Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 10- Programs Area CSS (Start) ------------------------*/
+.programs .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(33rem, 1fr));
+    gap: 3rem;
+}
+
+.program-item{
+    background-color: var(--white);
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    padding: 3rem;
+    border-radius: var(--border-radius);
+    border-top: 2rem solid var(--white);
+    border-bottom: 2rem solid var(--white);
+}
+
+.program-item.first{
+    border-color: var(--Darkgreen);
+}
+
+.program-item.second{
+    border-color: var(--pink);
+}
+
+.program-item.third{
+    border-color: var(--purple);
+}
+
+.program-item .image{
+    height: 20rem;
+}
+
+.program-item .content{
+    position: relative;
+    padding-top: 3rem;
+}
+
+.program-item .content h4{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 400;
+    padding: 1rem 0;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+    width: 80%;
+    color: var(--white);
+    border-radius: var(--border-radius);
+    font-family: 'DynaPuff', cursive;
+}
+
+.program-item.first .content h4{
+    background-color: var(--Darkgreen);
+}
+
+.program-item.second .content h4{
+    background-color: var(--pink);
+}
+
+.program-item.third .content h4{
+    background-color: var(--purple);
+}
+
+.program-item .content h6{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 400;
+    padding: 1rem 0;
+    font-family: 'DynaPuff', cursive;
+}
+
+.program-item.first .content h6{
+    color: var(--Darkgreen);
+}
+
+.program-item.second .content h6{
+    color: var(--pink);
+}
+
+.program-item.third .content h6{
+    color: var(--purple);
+}
+
+.program-item p{
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+/*--------------------- 10- Programs Area CSS (End) ------------------------*/
+
+
+
+/*--------------------- 11- Pricing Area CSS (Start) ---------------------*/
+.pricing .box-container{
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(33rem, 1fr))[auto-fit];
+        grid-template-columns: repeat(auto-fit, minmax(33rem, 1fr));
+    gap: 2rem;
+}
+  
+.pricing-item{
+    text-align: center;
+    padding-bottom: 2rem;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-item:nth-child(1){
+    background-color: var(--pink);
+}
+
+.pricing-item:nth-child(2){
+    background-color: var(--purple);
+}
+
+.pricing-item:nth-child(3){
+    background-color: var(--green);
+}
+
+.pricing-item .intro{
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 4rem 0;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.pricing-item h3{
+    color: var(--white);
+    font-size: 3rem;
+    font-weight: 500;
+    font-family: 'DynaPuff', cursive;
+}
+  
+.pricing-item .price{
+    color:var(--white);
+    font-size: 5rem;
+    font-weight: bolder;
+    padding: 1rem 0;
+}
+  
+.pricing-item p{
+    color: var(--white);
+    font-size: 2rem;
+    font-weight: 500;
+}
+  
+.pricing-item ul{
+    list-style: none;
+    padding: 2rem 0;
+}
+  
+.pricing-item ul li{
+    padding: 0.7rem 0;
+    font-size: 1.7rem;
+    color: var(--white);
+}
+  
+.pricing-item .btn{
+    border: 0.1rem solid var(--white);
+    background: var(--white);
+    border-radius: 5rem;
+    overflow: hidden;
+}
+
+.pricing-item:nth-child(1) .btn{
+    color: var(--pink);
+}
+
+.pricing-item:nth-child(2) .btn{
+    color: var(--purple);
+}
+
+.pricing-item:nth-child(3) .btn{
+    color: var(--green);
+}
+
+/*--------------------- 11- Pricing Area CSS (End) ---------------------*/
+
+ 
+
+/*--------------------- 12- Team Area CSS (Start) ---------------------*/ 
+.team .box-container{
+    display: -ms-grid;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 1rem;
+}
+
+.team-item:nth-child(1){
+    border-bottom: 0.5rem solid var(--pink);
+}
+
+.team-item:nth-child(2){
+    border-top: 0.5rem solid var(--purple);
+}
+
+.team-item:nth-child(3){
+    border-bottom: 0.5rem solid var(--green);
+}
+
+.team-item:nth-child(4){  
+    border-top: 0.5rem solid var(--brown);  
+}
+
+.team-item .image{
+    height: 25rem;
+    overflow: hidden;
+}
+
+.team-item .image:hover img{
+    -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+}
+
+.team-item .content{
+    text-align: center;
+    padding: 4rem 0;
+    background: var(--white);
+}
+
+.team-item.first .content{
+    color: var(--pink);
+}
+
+.team-item.second .content{
+    color: var(--purple);
+}
+
+.team-item.third .content{
+    color: var(--green);
+}
+
+.team-item.fourth .content{
+    color: var(--brown);
+}
+
+.team-item .content h2{
+    font-family: 'DynaPuff', cursive;
+    font-size: 2.5rem;
+    font-weight: 300;
+}
+
+.team-item .content p{
+    color: var(--black);
+    font-size: 1.6rem;
+    font-weight: 500;
+    padding: 1rem 0; 
+    font-weight: bold;
+}
+
+.team-item .content .links{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;  
+    gap: 3rem;
+    padding-top: 1rem;
+}
+
+.team-item .content .links i{
+    font-size: 1.5rem;
+}
+
+.team-item.first .content .links i{
+    color: var(--pink);
+}
+
+.team-item.second .content .links i{
+    color: var(--purple);
+}
+
+.team-item.third .content .links i{
+    color: var(--green);
+}
+
+.team-item.fourth .content .links i{
+    color: var(--brown);
+}
+
+.team-item .content .links i:hover{
+    color: var(--dark-purple);
+}
+
+/*--------------------- 12- Team Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 13- Testimonials Area CSS (Start) ---------------------*/
+.testimonial-slider{
+    position: relative;
+    padding: 2rem 20rem 4rem 20rem;
+    overflow: hidden;
+}
+
+.testimonial-slider .swiper-button-next,
+.testimonial-slider .swiper-button-prev{
+    background-color: var(--pink);
+    color: var(--white);
+    font-size: 1rem;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+}
+
+.testimonial-slider .swiper-button-next::after,
+.testimonial-slider .swiper-button-prev::after {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--white);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.testimonial-slider .swiper-button-next:hover,
+.testimonial-slider .swiper-button-prev:hover {
+    color: var(--white);
+    background-color: var(--purple);
+}
+
+.testi-item{
+    padding: 2rem;
+    text-align: center;
+    border: 0.2rem solid var(--pink);
+    border-radius: var(--border-radius);
+}
+
+.testi-item .image{
+    width: 13rem;
+    height: 13rem;
+    overflow: hidden;
+    margin: 0rem auto;
+    border-radius: var(--border-radius);
+}
+
+.testi-item:hover .image img{
+    -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+}
+
+.testi-item .content{
+    padding-top: 2rem;
+}
+
+.testi-item .content p{
+    font-size: 1.7rem;
+    padding: 1rem 0;
+    color: var(--black);
+    line-height: 1.7;
+}
+
+.testi-item .fa-quote-left{
+    font-size: 2rem;
+    color: var(--pink);
+    padding-right: 1rem;
+}
+
+.testi-item .content .stars i{
+    font-size: 1.8rem;
+    color: var(--pink);
+    margin: 1rem auto;
+}
+
+.testi-item .content h2{
+    font-size: 2.2rem;
+    padding-bottom: 0.5rem;
+    color: var(--pink);
+}
+
+.testi-item .content h5{
+    font-size: 1.6rem;
+    color: var(--purple);
+    line-height: 1.5;
+}
+
+/*--------------------- 13- Testimonials Area CSS (End) ----------------*/
+
+
+
+
+/*--------------------- 14- FAQs Area CSS (Start) ---------------------*/
+.faq .box-container{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.faq .image{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+    height: 50rem;
+}
+
+.faq .image img{
+    border-radius: 50% 50% 50% 50% / 30% 29% 71% 70%;
+}
+
+.faq .accordion-container{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+}
+
+.faq .accordion{
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    background: var(--white);
+    margin-bottom: 1.5rem;
+    -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.faq .accordion:last-child{
+    margin-bottom: 0rem;
+}
+
+.faq .accordion .accordion-heading{
+    background: var(--pink);
+    padding: 2rem 3rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 1rem;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    cursor: pointer;
+}
+
+.faq .accordion.active .accordion-heading{
+    background: var(--dark-purple);
+}
+
+.faq .accordion .accordion-heading h3{
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.faq .accordion .accordion-heading i{
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.faq .accordion.active .accordion-heading i{
+    -webkit-transform: rotate(180deg);
+            transform: rotate(180deg);
+}
+
+.faq .accordion .accordioin-content {
+    padding: 2rem;
+    padding-top: 1rem;
+    font-size: 1.5rem;
+    line-height: 2;
+    color: var(--grey);
+    display: none;
+}
+
+.faq .accordion.active .accordioin-content{
+    display: block;
+}
+
+/*--------------------- 14- FAQs Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 15- Blog Area CSS (Start) ---------------------*/
+.blogs .box-container{
+    display: -ms-grid;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(33rem, 1fr));
+    gap: 1rem;
+}
+
+.blog-item{
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border: 0.1rem solid rgba(0, 0, 0, 0.1);
+    background: var(--white);
+}
+
+.blog-item .image{
+    height: 25rem;
+    overflow: hidden;
+    position: relative;
+    -webkit-clip-path: polygon(100% 0, 100% 100%, 81% 96%, 67% 96%, 36% 95%, 11% 96%, 0 100%, 0 0);
+            clip-path: polygon(100% 0, 100% 100%, 81% 96%, 67% 96%, 36% 95%, 11% 96%, 0 100%, 0 0);
+}
+
+.blog-item:hover .image img {
+    -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+}
+
+.blog-item .image .date{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    color: var(--white);
+    padding: 2rem;
+    font-size: 1.5rem;
+    text-align: center;
+    border-bottom-right-radius: 2rem;
+}
+
+.blog-item.first .image .date{
+    background: var(--pink);    
+}
+
+.blog-item.second .image .date{
+    background: var(--purple);    
+}
+
+.blog-item.third .image .date{
+    background: var(--green);    
+}
+
+.blog-item .content{
+    padding: 1rem;
+    position: relative;
+}
+
+.blog-item .content .main-heading{
+    display: inline-block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.blog-item .content .main-heading:hover{
+    color: var(--black);
+}
+
+.blog-item.first .content .main-heading{
+    color: var(--pink);
+}
+
+.blog-item.second .content .main-heading{
+    color: var(--purple);
+}
+
+.blog-item.third .content .main-heading{
+    color: var(--green);
+}
+
+.blog-item .content p{
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    color: var(--grey);
+    line-height: 1.5;
+}
+
+.blog-item .details{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;  
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    gap: 1rem; 
+    border-top: 0.1rem solid rgba(0, 0, 0, 0.1);
+}
+
+.blog-item .details .item{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;  
+    gap: 1rem;
+}
+
+.blog-item .details .item i{
+    font-size: 1.3rem;
+}
+
+.blog-item.first .details .item i{
+    color: var(--pink);
+}
+
+.blog-item.second .details .item i{
+    color: var(--purple);
+}
+
+.blog-item.third .details .item i{
+    color: var(--green);
+}
+
+.blog-item .details .item p{
+    color: var(--black);
+    font-size: 1.5rem;
+}
+
+/*--------------------- 15- Blog Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 16- Contact Area CSS (Start) ---------------------*/
+.contact .box-container{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 2rem;
+    background: var(--white);
+    border: 0.1rem solid rgba(0, 0, 0, 0.08);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+}
+
+.contact-info{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+    background: var(--dark-purple);
+    padding: 5rem 3rem;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+}
+
+.contact-info h2{
+    font-size: 2rem;
+    color: var(--white);
+    padding-bottom: 0.2rem;
+}
+
+.contact-info span{
+    background: var(--pink);
+    display: block;
+    width: 6rem;
+    height: 0.4rem;
+}
+
+.contact-info p{
+    color: var(--white);
+    font-size: 1.6rem;
+    padding: 1rem 0;
+}
+
+.contact-info .info-item{
+    color: var(--white);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 1.5rem 0;
+    padding-left: 2rem;
+}
+
+.contact-info .info-item i{
+    font-size: 2rem;
+    margin-right: 2rem;
+    color: var(--pink);
+}
+
+.contact-info .info-item .content{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.contact-info .info-item .content h3{
+    font-size: 1.8rem;
+    color: var(--white); 
+}
+
+.contact-info .info-item .content p {
+    font-size: 1.4rem;
+    padding-left: 0.6rem;
+    color: var(--white);
+}
+
+.contact-form{
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 40rem;
+        flex: 1 1 40rem;
+    padding: 1rem;
+}
+
+/* Form Autofilled input fields */
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form input:-webkit-autofill:active {
+    color: var(--black) !important;
+    -webkit-transition: background-color 5000s ease-in-out 0s;
+            transition: background-color 5000s ease-in-out 0s;
+}
+
+.contact-form h3{
+    text-align: center;
+    color: var(--black);
+    font-size: 3rem;
+    padding-bottom: 2rem;
+}
+
+.contact-form .box{
+    width: 100%;
+    font-size: 1.6rem;
+    color: var(--black);
+    text-transform: none;
+    background-color: transparent;
+    border-bottom: 0.1rem solid var(--purple);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-form .box::placeholder{
+    text-transform: capitalize;
+    color: var(--grey);
+}
+
+.contact-form .box:focus{
+    border-color: var(--pink);
+}
+
+.contact-form textarea{
+    width: 100%;
+    height: 15rem;
+    resize: none;
+}
+
+.contact-form .alert{
+    font-size: 2rem;
+    color: var(--pink);
+    padding-left: 1rem;
+}
+
+.contact iframe{
+    width: 100%;
+    height: 30rem;
+    -webkit-box-shadow: var(--box-shadow);
+            box-shadow: var(--box-shadow);
+}
+
+/*--------------------- 16- Contact Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 17- Footer Area CSS (Start) ---------------------*/
+.footer {
+    background: var(--black);
+    padding: 0rem 5%;
+}
+
+.footer .box-container{
+    display: -ms-grid;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.footer-item p{
+    color: var(--white);
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+.footer-item h2{
+    color: var(--white);
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 0.2rem;
+    padding-bottom: 0.6rem;
+}
+
+.footer-item .design{
+    display: block;
+    height: 2.5px;
+    width: 50px;
+    background: var(--pink);
+    margin-bottom: 1.5rem;
+}
+
+.footer-item .info p{
+    display: block;
+    font-size: 1.6rem;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+}
+
+.footer-item .info i{
+    color: var(--pink);
+    padding-right: 1rem;
+}
+
+.footer-item .info .gmail{
+    text-transform: none;
+}
+
+.footer-item .social{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.footer-item .social a{
+    display: inline-block;
+    height: 4rem;
+    width: 4rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    border: 1.5px solid var(--pink);
+    border-radius: 91% 9% 91% 9% / 9% 92% 8% 91%;
+}
+
+.footer-item .social a i{
+    color: var(--white);
+    font-size: 2rem;
+}
+
+.footer-item .social a:hover{
+    background-color: var(--pink);
+    border: 0.1rem solid var(--pink);
+}
+
+.footer-item .social a:hover i{
+    color: var(--white);
+}
+
+.footer-item .links a,
+.footer-item .iinks p{
+    display: block;
+    font-size: 1.6rem;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+}
+
+.footer-item .links a i,
+.footer-item .links p i{
+    padding-right: 0.5rem;
+    color: var(--pink);
+}
+
+.footer-item .links a:hover{
+    color: var(--pink);
+}
+
+.footer-gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 0.2rem;
+}
+
+.footer .content{
+    text-align: center;
+    padding: 2rem 0;
+    border-top: 0.1rem solid var(--white);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer .content p{
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+.footer .content p span{
+    color: var(--pink);
+}
+
+.footer .content a{
+    font-size: 1.5rem;
+    color: var(--white);
+    display: inline-block;
+    padding: 0 1rem;
+    border-right: 1.5px solid var(--white);
+}
+
+.footer .content a:first-child{
+    padding-left: 0;
+}
+
+.footer .content a:last-child{
+    border-right: none;
+}
+
+.footer .content a:hover{
+    color: var(--pink);
+}
+
+/*--------------------- 17- Footer Area CSS (End) ---------------------*/
+
+
+
+/*--------------------- 18- Scroll-Top Area CSS (Start) ---------------------*/
+.scroll-top{
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    height: 4.5rem;
+    width: 4.5rem;
+    font-size: 3rem;
+    font-weight: lighter;
+    color: var(--white);
+    background: var(--pink);
+    border-radius: 50%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-transition: all 0.2s;
+    -moz-transition: all 0.2s;
+    -o-transition: all 0.2s;
+    transition: all 0.2s;
+    z-index: 999;
+    border-radius: 91% 9% 91% 9% / 9% 92% 8% 91%;
+}
+
+.scroll-top:hover{
+    background: var(--dark-purple);
+}
+
+/*--------------------- 18- Scroll-Top Area CSS (End) ---------------------*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

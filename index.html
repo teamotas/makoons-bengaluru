@@ -1,0 +1,1412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Title -->
+  <title>Makoons | Bengaluru</title>
+
+  <!-- Favicon -->
+  <!-- <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico"> -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+<!-- Font-Awesome CSS -->
+<link rel="stylesheet" href="css/all.min.css">
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+<!-- Magnific-Popup CSS -->
+<link rel="stylesheet" href="css/magnific-popup.css">
+
+<!-- Animation -->
+<link rel="stylesheet" href="css/aos.css">
+
+<!-- Custom Stylesheets -->
+<link rel="stylesheet"  href="css/main.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+  <link rel="stylesheet" href="assets/vendors/bootstrap/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="assets/vendors/bootstrap-select/bootstrap-select.min.css" />
+	<!-- <link rel="stylesheet" href="assets/vendors/animate/animate.min.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/fontawesome/css/all.min.css" /> -->
+	<link rel="stylesheet" href="assets/vendors/jquery-ui/jquery-ui.css" />
+	<!-- <link rel="stylesheet" href="assets/vendors/jarallax/jarallax.css" /> -->
+	<link rel="stylesheet" href="assets/vendors/jquery-magnific-popup/jquery.magnific-popup.css" />
+	<!-- <link rel="stylesheet" href="assets/vendors/nouislider/nouislider.min.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/nouislider/nouislider.pips.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/tiny-slider/tiny-slider.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/kidearn-icons/style.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/owl-carousel/css/owl.carousel.min.css" /> -->
+	<!-- <link rel="stylesheet" href="assets/vendors/owl-carousel/css/owl.theme.default.min.css" /> -->
+
+	<!-- template styles -->
+	<link rel="stylesheet" href="assets/css/kidearn.css" />
+
+    
+  <style>
+    .footers {
+      padding: 120px 20px 20px;
+      text-align: center;
+      font-size: 14px;
+      position: relative;
+      border-bottom: 1px solid #D2D2D2;
+      background: var(--kidearn-gray, #FAF5F2);
+      border-top: 1px solid #D2D2D2;
+      margin-top: 90px;
+    }
+    .footers .img-class {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+      gap: 20px; /* Space between items */
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    .footers img {
+      width: 150px; /* Smaller default size */
+      height: auto;
+      mix-blend-mode: multiply;
+      transition: transform 0.3s ease; /* Smooth image scaling on hover */
+    }
+
+    .footers img:hover {
+      transform: scale(1.1); /* Slightly enlarge image on hover */
+    }
+
+    /* Responsive adjustments */
+    @media (min-width: 768px) {
+      .footers img {
+        width: 180px; /* Increase image size for medium screens */
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footers img {
+        width: 200px; /* Increase image size for larger screens */
+      }
+    }
+
+    @media (max-width: 767px) {
+      .footers .img-class {
+        flex-direction: column; /* Stack images vertically on small screens */
+        gap: 15px; /* Adjust gap for smaller screens */
+      }
+
+      .footers img {
+        width: 100px; /* Reduce image size for smaller screens */
+      }
+    }
+
+    .benefits {
+      background-color: var(--grey);
+      padding: 50px 20px;
+      text-align: center;
+      /* border-radius: 20px; */
+      box-shadow: var(--box-shadow);
+    }
+
+    .benefits h1.heading {
+      /* font-size: 2.5em; */
+      color: var(--dark-purple);
+      margin-bottom: 10px;
+      text-shadow: var(--text-shadow);
+    }
+
+    .benefits h1.heading span {
+      color: var(--pink);
+    }
+
+    .benefits p {
+      font-size: 1.2em;
+      color: var(--grey);
+      margin-bottom: 40px;
+      display: none;
+    }
+
+    .benefits-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .benefit-item {
+      width: 150px;
+      text-align: center;
+      background-color: var(--light-background);
+      padding: 20px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .benefit-item:nth-child(1) {
+      background-color: var(--purple);
+    }
+
+    .benefit-item:nth-child(2) {
+      background-color: var(--green);
+    }
+
+    .benefit-item:nth-child(3) {
+      background-color: var(--coral);
+    }
+
+    .benefit-item:nth-child(4) {
+      background-color: var(--blue);
+    }
+
+    .benefit-item:nth-child(5) {
+      background-color: var(--pink);
+    }
+
+    .benefit-item:nth-child(6) {
+      background-color: var(--yellow);
+    }
+
+    .benefit-item:hover {
+      transform: translateY(-10px);
+    }
+
+    .benefit-item img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+      filter: invert(100%); /* Makes the white icons black */
+    }
+
+    .benefit-item h3 {
+      font-size: 1em;
+      color: var(--white);
+      margin-top: 0;
+    }
+
+    @media (max-width: 768px) {
+      .benefit-item {
+        width: 120px;
+      }
+    }
+
+    .methodology {
+      background-color: var(--green);
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      margin-bottom: 50px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .methodology .heading{
+      margin-top: 25px;
+    }
+	  
+	      @media (max-width: 768px) {
+      .methodology .heading {
+        padding:50px 40px;
+      }
+			      .methodology  p{
+      font-size: 1.3em;
+
+    }
+    }
+    .methodology  p{
+      font-size: 1.9em;
+    color: var(--grey);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 2;
+    line-height: normal;
+    }
+
+    .methodology-container {
+      display: flex;
+      justify-content: space-evenly;
+      flex-wrap: wrap;
+      gap: 15px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .methodology-item {
+      background-color: var(--brown);
+      padding: 30px 20px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      flex: 1;
+      min-width: 250px;
+      max-width: 350px;
+      text-align: left;
+      transition: transform 0.3s ease-in-out;
+      position: relative;
+    }
+
+    .methodology-item:hover {
+      transform: translateY(-10px);
+    }
+
+    .methodology-item .icon-container {
+      width: 60px;
+      height: 60px;
+      background-color: var(--pink);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 15px;
+      box-shadow: var(--box-shadow);
+      transition: background-color 0.3s ease-in-out;
+      display: none;
+    }
+
+    .methodology-item .icon-container img {
+      width: 30px;
+      height: 30px;
+      filter: brightness(0) invert(1);
+    }
+
+    .methodology-item:hover .icon-container {
+      background-color: var(--yellow);
+    }
+
+    .methodology-item h3 {
+      font-size: 2.3em;
+      color: var(--purple);
+      margin-bottom: 15px;
+      text-align: center;
+      text-shadow: var(--text-shadow);
+      margin: 10px;
+    }
+
+
+    .methodology-item p, .methodology-item ul {
+      font-size: 1em;
+      color: var(--grey);
+      line-height: 1.5;
+      display: block;
+    }
+
+    .methodology-item ul {
+      padding-left: 20px;
+      list-style-type: disc;
+    }
+
+    .methodology-item li {
+      margin-bottom: 10px;
+      list-style: none;
+    }
+
+    @media (max-width: 768px) {
+      .methodology-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .methodology-item {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 20px;
+      }
+    }
+
+    .cta-button {
+      background-color: var(--green);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 1em;
+      text-transform: uppercase;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      box-shadow: var(--box-shadow);
+    }
+
+    .cta-button:hover {
+      background-color: var(--dark-purple);
+    }
+    .phones {
+      position: fixed;
+      left: 30px;
+      bottom: 120px;
+      display: flex;
+      width: 34px;
+      height: 74px;
+      align-items: center;
+      justify-content: center;
+      transition: 0.5s;
+      z-index: 99;
+    }
+
+    .whatsapp {
+      position: fixed;
+      left: 30px;
+      bottom: 30px;
+      display: flex;
+      width: 50px;
+      height: 50px;
+      align-items: center;
+      justify-content: center;
+      transition: 0.5s;
+      z-index: 99;
+    }
+    .phones img, .whatsapp img {
+      max-height: 200px;
+      width: 100px;
+      object-fit: cover;
+    }
+
+    .phones-img {
+      width: 100px;
+      height: 150%; /* Ensure height is controlled too */
+      object-fit: cover;
+    }
+
+    .whatsapp-img {
+      width: 100px;
+      height: 150%; /* Ensure height is controlled too */
+      object-fit: cover;
+    }
+
+    .button-bootm {
+      /* width: 100%; */
+      /* display: none; */
+      position: fixed;
+      bottom: 40px;
+      right: 10px;
+      /* transform: translate(-50%, -50%); */
+      /* background-color: #fff; */
+      padding: 20px;
+      /* border: 1px solid #ccc; */
+      /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); */
+      text-align: right;
+      z-index: 999;
+    }
+    .button-bootm img{ 
+      width: 250px;
+    }
+  </style>
+	
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11127357473">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-11127357473');
+	
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '741021064413314'); 
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1" 
+src="https://www.facebook.com/tr?id=741021064413314&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+
+</head>
+<body>
+
+  <!-- ==================== Scroll-Top Area (Start) ==================== -->
+  <a href="" class="scroll-top">
+    <i class="fas fa-angle-up"></i>
+  </a>
+  <a href="tel:8951893121" class="border-3 border-primary phones">
+    <img src="./images/bang_images/call.gif"  class="phones-img">
+  </a>
+  <a href="https://wa.me/+918951893121" class="border-3 border-primary whatsapp">
+    <img src="./images/bang_images/whatsapp.gif" class="whatsapp-img">
+  </a>
+  <!-- ==================== Scroll-Top Area (End) ==================== -->
+  
+  <!-- ==================== Header Area (Start) ==================== -->
+  <header class="header">
+
+    <!-- Logo -->
+    <a class="logo" href="index.html">
+        <img src="images/logoo.png" alt="logo">
+    </a>
+
+    <!-- Navigation menu -->
+    <nav class="navbar">
+        <a href="index.html">home</a>
+        <a href="index.html#about">about</a>
+        <a href="index.html#programs">programs</a>
+        <a href="index.html#gallery">gallery</a>
+        <a href="index.html#testimonials">testimonials</a>
+        <a href="index.html#contact">contact</a>
+    </nav>
+    <!-- Hamburger menu icon -->
+    <i class="fas fa-bars" id="menu-btn"></i>
+
+  </header>
+
+  <!-- ==================== Header Area (End) ==================== -->
+
+  <!-- ==================== Home Area (Start) ==================== -->
+  <section class="home" id="home">
+
+    <!-- Home Slider -->
+    <div class="swiper-container home-slider">
+        <div class="swiper-wrapper">
+
+            <!-- Home Slide 1 -->
+            <div class="swiper-slide home-item">
+                <img src="./images/bang_images/3.jpg" alt="Happy children at Makoons Preschool" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="content">
+                    <div class="text" data-aos="zoom-out">
+                        <h2>Welcome to Makoons Preschool</h2> <!-- Home Heading -->
+                        <p>We nurture young minds with the best early childhood experience at Makoons, Ulsoor, Bengaluru.</p> <!-- Home Description -->
+                        <a href="#contact" class="btn" style="font-size:2rem">Get in Touch<span></span></a> <!-- Contact Button -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Slide 2 -->
+            <div class="swiper-slide home-item">
+                <img src="./images/bang_images/5 (2).jpg" alt="Engaging activities at Makoons Preschool"> <!-- Home Image -->
+                <div class="content">
+                    <div class="text" data-aos="zoom-out">
+                        <h2>Where Curiosity Thrives</h2> <!-- Home Heading -->
+                        <p>We create an environment where children’s curiosity and love for learning are fostered every day.</p> <!-- Home Description -->
+                        <a href="#contact" class="btn" style="font-size:2rem">Contact Us<span></span></a> <!-- Contact Button -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Slide 3 -->
+            <div class="swiper-slide home-item">
+                <img src="./images/bang_images/classes/IMG-20240826-WA0055.jpg" alt="Joyful learning at Makoons Preschool"> <!-- Home Image -->
+                <div class="content">
+                    <div class="text" data-aos="zoom-out">
+                        <h2>Another Day of Joyful Learning</h2> <!-- Home Heading -->
+                        <p>At Makoons, each day is filled with fun, creativity, and opportunities for growth.</p> <!-- Home Description -->
+                        <a href="#contact" class="btn" style="font-size:2rem">Learn More<span></span></a> <!-- Contact Button -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Home Slider Pagination -->
+        <div class="swiper-pagination swiper-pagination1"></div>
+
+        <!-- Home Slider Navigation Buttons -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+    </div>
+
+  </section>
+  <!-- ==================== Home Area (End) ==================== -->
+
+  <!-- ==================== About Area (Start) ==================== -->
+  <section class="about" id="about">
+
+    <!-- Section Heading -->
+    <h1 class="heading"><span>about</span> makoons</h1>
+
+    <div class="box-container">
+
+      <!-- About Image -->
+      <div class="image">
+        <img src="images/bang_images/3.jpg" alt="">
+      </div>
+
+      <!-- About Content -->
+      <div class="content" data-aos="fade-right">
+        <h2>welcome to the Makoons Pre-school.</h2>  <!-- Main Heading -->
+        <p>At Makoons Preschool in bangalore, we are passionate about excellence and innovation in early childhood education. With over a decade of collective experience in creating nurturing and stimulating environments, we cater to the unique needs, talents, and interests of every child.</p> <!-- Paragraph 1 -->
+        <p>With the best-of-its-kind Preschool Franchise in Bangalore, we firmly believe in the power of education to nurture young minds. Our comprehensive curriculum is designed to foster holistic development and includes:
+
+          Music: Encouraging creativity and rhythm through musical activities. Children explore various instruments, learn basic musical concepts, and participate in group singing and rhythm exercises. These activities help develop auditory skills and foster a love for music.
+          
+          </p> <!-- Paragraph 2 -->
+        <a href="#contact" class="btn" style="font-size:2rem" id="order-btn">contact us</a> <!-- Contact Button -->
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ==================== About Area (End) ==================== -->  
+
+  <section class="benefits">
+    <h1 class="heading"><span>Our</span>  Benefits</h1> 
+    <p>We make a difference in the life of a child</p>
+    <div class="benefits-container">
+        <div class="benefit-item">
+            <img src="./images/bang_images/home.png" alt="Home-like environment">
+            <h3>Home-like environment</h3>
+        </div>
+        <div class="benefit-item">
+            <img src="./images/bang_images/play-with-child.png" alt="Activity room">
+            <h3>Activity room</h3>
+        </div>
+        <div class="benefit-item">
+            <img src="./images/bang_images/insurance.png" alt="Safety and security">
+            <h3>Safety and security</h3>
+        </div>
+        <div class="benefit-item">
+            <img src="./images/bang_images/teach.png" alt="Quality educators">
+            <h3>Quality educators</h3>
+        </div>
+        <div class="benefit-item">
+            <img src="./images/bang_images/puzzle.png" alt="Play to learn">
+            <h3>Play to learn</h3>
+        </div>
+        <div class="benefit-item">
+            <img src="./images/bang_images/restaurant.png" alt="Hygienic foods">
+            <h3>Hygienic foods</h3>
+        </div>
+    </div>
+  </section>
+
+  <!-- ==================== Programs Area (Start) ==================== -->
+  <section class="programs" id="programs">
+
+    <!-- Section Heading -->
+    <h1 class="heading">our <span>programs</span></h1>
+
+    <div class="box-container">
+
+      <!-- Program Item 1: Infants -->
+      <div class="program-item first" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/Toddlers-Club.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>1.2 to 1.6 Years</h4> <!-- Age Group -->
+          <h6>Toddler Club</h6> <!-- Program Name -->
+          <p>Our Toddlers Club Program is designed to provide a heartwarming and gentle environment to our youngest ones. This brings a magical understanding and early           learning ability to them.</p> <!-- Program Description -->
+        </div>
+      </div>
+
+      <!-- Program Item 2: Toddlers -->
+      <div class="program-item second" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/makoons-world.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>1.8 to 2.5 Years</h4> <!-- Age Group -->
+          <h6>Play Group</h6> <!-- Program Name -->
+          <p>Our program is crafted to build individuality by
+            exploring,
+            learning, and preparing for a joyful and successful life outside the home in a
+            happy-loving
+            environment.</p> <!-- Program Description -->
+        </div>
+      </div>
+
+      <!-- Program Item 3: Preschool -->
+      <div class="program-item third" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/Senior-KG.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>4.5 to 5.5 Years</h4> <!-- Age Group -->
+          <h6>Senior KG</h6> <!-- Program Name -->
+          <p>Our Kindergarten Senior KG program is crucial as
+            well as an
+            exciting stage where young minds continue to flaunt and build the joy of learning in
+            themself. </p> <!-- Program Description -->
+        </div>
+      </div>
+
+      <!-- Program Item 4: Preschool -->
+      <div class="program-item third" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/Daycare.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>1 to 12 years</h4> <!-- Age Group -->
+          <h6>Day Care</h6> <!-- Program Name -->
+          <p>In our Daycare program, curiosity takes flight to
+            bloom
+            individuality, and each day is a vibrant chapter in the personalized journey of
+            young minds. </p> <!-- Program Description -->
+        </div>
+      </div>
+
+      <!-- Program Item 6: Infants -->
+      <div class="program-item first" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/Junior-KG.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>3.5 to 4.5 Years</h4> <!-- Age Group -->
+          <h6>junior KG</h6> <!-- Program Name -->
+          <p>Our Kindergarten Junior KG program is an adventure
+            where your little ones experience fun learning, creativity, and activities to grow
+            smart and happy at every step.</p> <!-- Program Description -->
+        </div>
+      </div>
+
+      <!-- Program Item 5: Toddlers -->
+      <div class="program-item second" data-aos="zoom-in">
+        <div class="image">
+          <img src="./images/bang_images/programs/Nursery.jpg" alt=""> <!-- Program Image -->
+        </div>
+        <div class="content">
+          <h4>2.5 to 3.5 Years</h4> <!-- Age Group -->
+          <h6>Nursery</h6> <!-- Program Name -->
+          <p>Our Nursery Program is designed to spark the imagination of learning in our little
+            ones. Here, young minds adventure the learning and exploring foundational concepts
+            through activities.</p> <!-- Program Description -->
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ==================== Programs Area (End) ==================== -->
+
+  <section class="methodology">
+    <h1 class="heading"><span>Our</span> Methodology</h1>
+    <p>Makoons Preschool is a tool of communication between Teachers and Students.</p>
+    
+    <div class="methodology-container">
+        <div class="methodology-item">
+            <div class="icon-container">
+                <img src="path/to/teaching-methods-icon.png" alt="Teaching Methods Icon">
+            </div>
+            <h3>Teaching Methods</h3>
+            <p>Provide high quality care and education for children below statutory school age.</p>
+            <ul class="mt-0">
+                <li>Playway</li>
+                <li>Montessori Method</li>
+                <li>Theme Based Method</li>
+                <li>Project Method</li>
+                <li>Multiple Intelligence</li>
+                <li>Syllabus as per CBSE Guidelines</li>
+            </ul>
+        </div>
+        
+        <div class="methodology-item">
+            <div class="icon-container">
+                <img src="path/to/acmes-curriculum-icon.png" alt="ACMES Curriculum Icon">
+            </div>
+            <h3>ACMES Curriculum</h3>
+            <ul>
+                <li>A – Aesthetic Development</li>
+                <li>C – Cognitive Development</li>
+                <li>M – Motor Skill</li>
+                <li>E – Emotional Development</li>
+                <li>S – Social Corner</li>
+            </ul>
+        </div>
+        
+        <div class="methodology-item">
+            <div class="icon-container">
+                <img src="path/to/objectives-icon.png" alt="Objectives Icon">
+            </div>
+            <h3>Objectives for Children's</h3>
+            <p>Express feelings (selecting bright colors for a painting to match a playful mood). Learn to channel frustration and anger in a socially acceptable way (punching and pounding clay). Assert individuality (drawing a pumpkin that differs in color and design from the traditional).</p>
+        </div>
+    </div>
+  </section>  
+
+  <!-- ==================== Gallery Area (Start) ==================== -->
+  <section class="gallery" id="gallery">
+
+    <!-- Section heading -->
+    <h1 class="heading">our <span>gallery</span></h1>
+
+    <!-- Filter controls -->
+    <ul class="controls">
+      <li class="button active" data-filter="all">all</li>
+      <li class="button fun" data-filter="fun">fun</li>
+      <li class="button class" data-filter="classes">classes</li>
+      <li class="button sport" data-filter="sports">sports</li>
+      <li class="button fun" data-filter="awards">awards</li>
+    </ul>
+
+    <div class="box-container">
+
+      <!-- Gallery Item 1 (fun - Lunch) -->
+      <div class="gallery-item image fun two">
+        <img src="images/bang_images/1.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/1.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>riding</h4>
+          <p>fun</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 2 (Class - Arts & Crafts) -->
+      <div class="gallery-item image classes two">
+        <img src="images/bang_images/6 (1).jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/6 (1).jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>learning pictures</h4>
+          <p>classes</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 3 (fun - Snacks) -->
+      <div class="gallery-item image fun three">
+        <img src="images/bang_images/17 (2).jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/17 (2).jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>see-saw</h4>
+          <p>fun</p>
+        </div>
+      </div>
+
+       <!-- Gallery Item 2 (Class - Arts & Crafts) -->
+       <div class="gallery-item image awards two">
+        <img src="images/bang_images/a6.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/a6.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4></h4>
+          <p>awards</p>
+        </div>
+      </div>
+      <!-- Gallery Item 4 (Sport - Exercise) -->
+      <div class="gallery-item image sports three">
+        <img src="images/bang_images/16.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/16.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>solving puzzles</h4>
+          <p>sports</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 5 (Class - Drawing) -->
+      <div class="gallery-item image classes three">
+        <img src="images/bang_images/3.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/3.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>story-telling</h4>
+          <p>classes</p>
+        </div>
+      </div>
+<!-- Gallery Item 2 (Class - Arts & Crafts) -->
+<div class="gallery-item image awards two">
+  <img src="images/bang_images/a1.jpg" alt="Gallery-Image">
+  <div class="content">
+    <a href="images/bang_images/a1.jpg"><i class="fas fa-expand-alt"></i></a>
+    <h4></h4>
+    <p>awards</p>
+  </div>
+</div>
+      <!-- Gallery Item 6 (Class - Social Science) -->
+      <div class="gallery-item image classes two">
+        <img src="images/bang_images/19.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/19.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>drawing</h4>
+          <p>classes</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 2 (Class - Arts & Crafts) -->
+      <div class="gallery-item image awards two">
+        <img src="images/bang_images/a25.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/a25.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4></h4>
+          <p>awards</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 7 (Sport - Swimming) -->
+      <div class="gallery-item image sports two">
+        <img src="images/bang_images/programs/Junior-KG.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/programs/Junior-KG.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4>crawling</h4>
+          <p>sports</p>
+        </div>
+      </div>
+
+      <!-- Gallery Item 2 (Class - Arts & Crafts) -->
+      <div class="gallery-item image awards three">
+        <img src="images/bang_images/a8.jpg" alt="Gallery-Image">
+        <div class="content">
+          <a href="images/bang_images/a8.jpg"><i class="fas fa-expand-alt"></i></a>
+          <h4></h4>
+          <p>awards</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ==================== Gallery Area (End) ==================== -->
+
+  <!-- ==================== Counter Area (Start) ==================== -->
+  <div class="counting">
+
+    <!-- Box 1: Number of Students -->
+    <div class="box one">
+      <i class="fas fa-child"></i>
+      <div class="info">
+        <h2 class="count" data-count="30">30+</h2>
+        <p></p>
+        <h3>students</h3>
+      </div>
+    </div>
+
+    <!-- Box 2: Number of Classes -->
+    <div class="box two">
+      <i class="fas fa-school"></i>
+      <div class="info">
+        <h2 class="count" data-count="6">6+</h2>
+        <p></p>
+        <h3>classes</h3>
+      </div>
+    </div>
+
+    <!-- Box 3: Number of Teachers -->
+    <div class="box three">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <div class="info">
+        <h2 class="count" data-count="10">10+</h2>
+        <p></p>
+        <h3>teachers</h3>
+      </div>
+    </div>
+
+    <!-- Box 4: Number of Certificates -->
+    <div class="box four">
+      <i class="fas fa-certificate"></i>
+      <div class="info">
+        <h2 class="count" data-count="17">17+</h2>
+        <p></p>
+        <h3>certificates</h3>
+      </div>
+    </div>
+
+  </div>
+  <!-- ==================== Counter Area (End) ==================== -->
+
+  <!-- ==================== Testimonials Area (Start) ==================== -->
+  <section class="testimonial" id="testimonials">
+
+    <!-- Section Heading -->
+    <h1 class="heading">our <span>testimonials</span></h1>
+
+    <!-- Testimonials Slider -->
+    <div class="swiper-container testimonial-slider">
+      <div class="swiper-wrapper">
+
+        <!-- Testimonial Slide 1 -->
+        <div class="swiper-slide testi-item">
+          <div class="image">
+            <img src="images/male.jpg" alt=""> <!-- Testimonial Author Image -->
+          </div>
+          <div class="content">
+            <p><i class="fas fa-quote-left"></i>My son studies here and he is having a great time.  His communication ha improved drastically. Arunima, the promoter has a good sense of child physiology and has designed the study curriculum according.  We wish this team good luck and thanks for the premium experience</p> <!-- Testimonial Content -->
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h2>Deepak Murthy</h2> <!-- Testimonial Author Name -->
+            <h5>parent</h5> <!-- Testimonial Author Designation -->
+          </div>
+        </div>
+
+        <!-- Testimonial Slide 2 -->
+        <div class="swiper-slide testi-item">
+          <div class="image">
+            <img src="images/male.jpg" alt=""> <!-- Testimonial Author Image -->
+          </div>
+          <div class="content">
+            <p><i class="fas fa-quote-left"></i>My child has shown remarkable progress in both academic and social skills since joining Makoons. The environment is safe, nurturing, and encourages creativity and curiosity. The facilities are clean and well-maintained, and the staff is always approachable and friendly. 👍👍</p> <!-- Testimonial Content -->
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h2>Surbhi Massey</h2> <!-- Testimonial Author Name -->
+            <h5>parent</h5> <!-- Testimonial Author Designation -->
+          </div>
+        </div>
+
+        <!-- Testimonial Slide 3 -->
+        <div class="swiper-slide testi-item">
+          <div class="image">
+            <img src="images/male.jpg" alt="">
+            <!--  Testimonial Author Image -->
+          </div>
+          <div class="content">
+            <p><i class="fas fa-quote-left"></i>Makoons Pre School has been amazing for my niece! The caring teachers and fun activities have really boosted her confidence and creativity. Highly recommend!</p> <!-- Testimonial Content -->
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h2>Sushant Sharma</h2> <!-- Testimonial Author Name -->
+            <h5>parent</h5> <!-- Testimonial Author Designation -->
+          </div>
+        </div>
+
+        <!-- Testimonial Slide 4 -->
+         <div class="swiper-slide testi-item">
+          <div class="image">
+            <img src="images/male.jpg" alt=""> 
+          </div>
+          <div class="content">
+            <p><i class="fas fa-quote-left"></i>Amazing lerning experience for my kids. All the best team Makoons.</p> 
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h2>MOHAMMED GHOUSE</h2> 
+            <h5>parent</h5> 
+          </div>
+        </div> 
+
+      </div>
+
+      <!-- Testimonial Slider Pagination -->
+      <div class="swiper-pagination swiper-pagination2"></div>
+
+      <!-- Testimonial Slider Navigation Buttons -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+    </div>
+
+  </section>
+  <!-- ==================== Testimonials Area (End) ==================== -->
+
+  <div class="container-fluid">
+    <div class="footers">
+      <h1 class="heading"><span>International </span> Affiliation</h1>
+      <div class="img-class">
+          <img src="./images/bang_images/a3.png" alt="NAEYC Logo">
+          <img src="./images/bang_images/a2.png" alt="Preschool Learning Alliance Logo" style="">
+          <img src="./images/bang_images/a4.png" alt="HighScope Logo" style="">
+          <img src="./images/bang_images/a1.png" alt="Trinity College London Logo">
+      </div>
+    </div>
+  </div>
+  <!-- ==================== FAQs Area (Start) ==================== -->
+  <section class="faq">
+
+    <div class="box-container">
+
+      <!-- FAQ Image -->
+      <div class="image" data-aos="zoom-in">
+        <img src="images/bang_images/19.jpg" alt="">
+      </div>
+
+      <!-- FAQ Accordion Container -->
+      <div class="accordion-container" data-aos="zoom-in">
+
+        <h1 class="heading"><span>FAQs</span></h1>
+
+        <!-- FAQ Accordion 1 -->
+        <div class="accordion ">
+          <div class="accordion-heading">
+            <h3>Does Makoons Preschool Bangalore offer transportation facilities?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">Yes, Makoons Preschool offers safe and reliable transportation facilities with trained staff to ensure the safe commute of children to and from the preschool.</p> <!-- FAQ Accordion Content -->
+        </div>
+
+        <!-- FAQ Accordion 2 -->
+        <div class="accordion">
+          <div class="accordion-heading">
+            <h3>What is the fee structure for Makoons Preschool, Bangalore?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">The fee structure varies based on the program and age group. Please contact Makoons, the best play school in Bangalore directly for detailed information on tuition fees and any available financial aid options.</p> <!-- FAQ Accordion Content -->
+        </div>
+
+        <!-- FAQ Accordion 3 -->
+        <div class="accordion">
+          <div class="accordion-heading">
+            <h3>What is the best age to enroll in Makoons Preschool, Bangalore?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">The ideal age to enroll in Makoons Preschool is between 2.5 to 3.5 years, when children are developmentally ready to benefit from structured learning and social interactions..</p> <!-- FAQ Accordion Content -->
+        </div>
+
+        <!-- FAQ Accordion 4 -->
+        <div class="accordion">
+          <div class="accordion-heading">
+            <h3>What can I expect in a typical day at Makoons Preschool?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">A typical day at Makoons Preschool in Bangalore includes a balanced mix of structured activities such as music, arts, science experiments, outdoor play, literacy, numeracy, and free play time, ensuring holistic development.</p> <!-- FAQ Accordion Content -->
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-heading">
+            <h3>How does Makoons Preschool Bangalore ensure the safety of children?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">Safety measures at Makoons Preschool include secure premises, CCTV surveillance, trained staff, regular safety drills, and strict adherence to hygiene and sanitation protocols.</p> <!-- FAQ Accordion Content -->
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-heading">
+            <h3>What are the benefits of enrolling my child at Makoons Preschool?</h3> <!-- FAQ Accordion Heading -->
+            <i class="fas fa-angle-down"></i> <!-- Toggle Icon -->
+          </div>
+          <p class="accordioin-content">Enrolling your child in Makoons Preschool in Bangalore offers numerous benefits, including a well-rounded curriculum that fosters cognitive, social, and physical development, a nurturing environment, and experienced teachers dedicated to each child's growth.</p> <!-- FAQ Accordion Content -->
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ==================== FAQs Area (End) ==================== -->
+
+  <!-- ==================== Contact Area (Start) ==================== -->
+  <section class="contact" id="contact">
+
+    <!-- Section Heading -->
+    <h1 class="heading"><span>contact</span> us</h1>
+
+    <div class="box-container">
+
+      <!-- Contact Form -->
+      <form method="post" class="contact-form" id="contact-form"  action="form.php">
+
+        <h3>send message</h3>
+
+        <input type="text" name="txtname" class="box" id="name" placeholder="name" required>
+        <input type="email" name="txtemail" class="box" id="email" placeholder="email" required>
+        <input type="text" name="txtmobile" class="box" id="Mobile" placeholder="Mobile" required maxlength="10" minlength="10">
+        <textarea cols="30" rows="10" name="comments" class="box" id="comment" placeholder="message" required></textarea>
+
+
+        <button type="submit" class="btn" style="font-size:2rem" name="submit" id="submit">submit</button> <!-- Submit Button -->
+
+        <span class="alert" id="msg"></span> <!-- Display Form Submission Message -->
+
+      </form>
+
+      <!-- Contact Information -->
+      <div class="contact-info" data-aos="zoom-in">
+
+        <h2>Contact us</h2>
+        <span></span>
+        <p>we are open to any suggestion or just to have a chat.</p>
+
+        <!-- Phone Contacts -->
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div class="content">
+            <h3>contact : </h3>
+            <a href="tel:+918951893121"><p>+91 8951-893-121</p></a>
+          </div>
+        </div>
+  
+        <!-- Opening Hours -->
+        <!-- <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <div class="content">
+            <h3>opening hours : </h3>
+            <div class="timing">
+              <p>mon - fri : 8am - 6pm</p>              
+            </div>
+          </div>
+        </div> -->
+  
+        <!-- Email Contacts -->
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div class="content">
+            <h3>Email : </h3>
+            <a href="mailto:Bengaluru.ulsoor@makoons.com"><p class="gmail">Bengaluru.ulsoor@makoons.com</p></a>
+          </div>
+        </div>
+  
+        <!-- Address -->
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div class="content">
+            <h3>address: </h3>
+            <a href="https://maps.app.goo.gl/8qnGVnsPzhjXaMnQA"><p>No.37/10, Yellappa Chetty Layout, Ulsoor Road, Bangalore, Karnataka-560042</p></a>
+          </div>
+        </div>
+  
+      </div>
+  
+    </div>
+
+    <!-- Google Maps Embed -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9015391066387!2d77.617971!3d12.978149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16853f9c7b95%3A0x558beefeb542c26a!2sChalet%20Building%2C%2037%2C%20Halasuru%2C%20Yellappa%20Chetty%20Layout%2C%20Sivanchetti%20Gardens%2C%20Bengaluru%2C%20Karnataka%20560042!5e0!3m2!1sen!2sin!4v1724676364158!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+
+  </section>
+  <!-- ==================== Contact Area (End) ==================== -->
+
+  <!-- ==================== Footer Area (Start) ==================== -->
+  <footer class="footer">
+
+    <div class="box-container">
+
+      <!-- About Description -->
+      <div class="footer-item">
+        <h2>about us</h2>
+        <span class="design"></span>
+        <p>Premier early education center in Bengaluru, nurturing curiosity and holistic growth in young minds.</p>
+            <div class="social">
+              <a href="https://www.facebook.com/Makoonsbengaluruulsoor"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://x.com/MakoonsB"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://www.instagram.com/makoonsplayschool"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/makoons-play-school"><i class="fab fa-linkedin"></i></a>
+              <a href="https://youtube.com/makoonsplayschool " target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+      </div>
+
+      <!-- Contact Information Section -->
+      <div class="footer-item">
+        <h2>get in touch</h2>
+        <span class="design"></span>
+        <div class="info">
+           
+            <a href="tel:+918951893121"> <p><i class="phone fas fa-phone"></i><span>+91 8951-893-121</span></p></a>
+            <a href="mailto:Bengaluru.ulsoor@makoons.com"><p><i class="envelope fas fa-envelope"></i><span class="gmail">Bengaluru.ulsoor@makoons.com</span></p></a>
+            <a href="https://maps.app.goo.gl/8qnGVnsPzhjXaMnQA"><p><i class="address fas fa-map"></i><span>No.37/10, Yellappa Chetty Layout, Ulsoor Road, Bangalore, Karnataka-560042</span></p></a>
+        </div>
+      </div>
+
+      <!-- Quick Links Section -->
+      <div class="footer-item">
+        <h2>quick links</h2>
+        <span class="design"></span>
+        <div class="links">
+          <a href="#home"><i class="fas fa-angle-right"></i>home</a>
+          <a href="#about"><i class="fas fa-angle-right"></i>about</a>
+          <!-- <a href="#classes"><i class="fas fa-angle-right"></i>classes</a> -->
+          <a href="#gallery"><i class="fas fa-angle-right"></i>gallery</a>
+          <a href="#programs"><i class="fas fa-angle-right"></i>programs</a>
+          <!-- <a href="#pricing"><i class="fas fa-angle-right"></i>pricing</a> -->
+          <!-- <a href="#testimonials"><i class="fas fa-angle-right"></i>testimonials</a> -->
+          <a href="#contact"><i class="fas fa-angle-right"></i>contact</a>
+        </div>
+      </div>
+
+      <!-- Our Gallery -->
+      <div class="footer-item">
+        <h2>gallery</h2>
+        <span class="design"></span>
+        <div class="footer-gallery">
+          <a href="./images/bang_images/9.jpg">
+            <img src="./images/bang_images/9.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/sports/WhatsApp Image 2024-08-26 at 18.07.54_a747af77.jpg">
+            <img src="./images/bang_images/sports/WhatsApp Image 2024-08-26 at 18.07.54_a747af77.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/sports/IMG-20240826-WA0012.jpg">
+            <img src="./images/bang_images/sports/IMG-20240826-WA0012.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/classes/IMG-20240826-WA0060.jpg">
+            <img src="./images/bang_images/classes/IMG-20240826-WA0060.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/programs/Nursery.jpg">
+            <img src="./images/bang_images/programs/Nursery.jpg" alt="Gallery-Image">
+          </a>
+          <a href="./images/bang_images/classes/IMG-20240826-WA0027.jpg">
+            <img src="./images/bang_images/classes/IMG-20240826-WA0027.jpg" alt="Gallery-Image">
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright Information & Links -->
+    <div class="content">
+      <p>designed by <a href="https://webiantdigitalindia.com/"><span>Webiant Digital India</span></a> | all rights reserved</p>
+      <!-- <div class="link">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#gallery">gallery</a>
+        <a href="#team">team</a>
+        <a href="#contact">contact</a>
+      </div> -->
+    </div>
+
+  </footer>
+  <!-- ==================== Footer Area (End) ==================== -->
+
+
+  <div class="popup" id="popup">
+		<button class="close-button" onclick="closePopup()">X</button>
+		<h3 class="sec-title__title">Send Enquiry</h3>
+
+		<form class="contact-one__form  form-one" action="form.php" method="post">
+			<div class="form-one__group">
+				<div class="form-one__control form-one__control--full">
+					<input type="text" name="txtname" placeholder="Your Name" required>
+				</div><!-- /.form-one__control  -->
+				<div class="form-one__control form-one__control--full">
+					<input type="email" name="txtemail" placeholder="Email Address" required>
+				</div><!-- /.form-one__control  -->
+				<div class="form-one__control form-one__control--full">
+					<input type="text" name="txtmobile" placeholder="Your Phone" pattern="[0-9]{10}" maxlength="10" required>
+				</div><!-- /.form-one__control  -->
+				
+				<div class="form-one__control form-one__control--full">
+					<textarea name="comments" placeholder="Write a Message"  ></textarea><!-- /# -->
+				</div><!-- /.form-one__control -->
+				
+				<div class="form-one__control form-one__control--full">
+					<button type="submit" class="kidearn-btn kidearn-btn--xl"><span>Get In
+							Touch</span></button>
+				</div><!-- /.form-one__control -->
+			</div><!-- /.form-one__group -->
+		</form>
+	</div>
+
+	<div class="button-bootm">
+		<img src="images/adm.gif" id="showPopupButton">
+		<!-- <img src="assets/images/call.gif"> -->
+	</div>
+
+
+
+
+	<script>
+		// Get the button element
+		var showPopupButton = document.getElementById('showPopupButton');
+
+		// Add a click event listener to the button
+		showPopupButton.addEventListener('click', function () {
+			// Show the popup
+			var popup = document.getElementById('popup');
+			popup.style.display = 'block';
+
+		});
+
+
+		function closePopup() {
+			var popup = document.getElementById('popup');
+			popup.style.display = 'none';
+		}
+
+	</script>
+
+
+	<script src="assets/vendors/jquery/jquery-3.7.0.min.js"></script>
+	<script src="assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
+	<script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+	<script src="assets/vendors/jarallax/jarallax.min.js"></script>
+	<script src="assets/vendors/jquery-ui/jquery-ui.js"></script>
+	<script src="assets/vendors/jquery-ajaxchimp/jquery.ajaxchimp.min.js"></script>
+	<script src="assets/vendors/jquery-appear/jquery.appear.min.js"></script>
+	<script src="assets/vendors/jquery-circle-progress/jquery.circle-progress.min.js"></script>
+	<script src="assets/vendors/jquery-magnific-popup/jquery.magnific-popup.min.js"></script>
+	<script src="assets/vendors/jquery-validate/jquery.validate.min.js"></script>
+	<script src="assets/vendors/nouislider/nouislider.min.js"></script>
+	<script src="assets/vendors/tiny-slider/tiny-slider.js"></script>
+	<script src="assets/vendors/wnumb/wNumb.min.js"></script>
+	<script src="assets/vendors/owl-carousel/js/owl.carousel.min.js"></script>
+	<script src="assets/vendors/wow/wow.js"></script>
+	<script src="assets/vendors/tilt/tilt.jquery.js"></script>
+	<script src="assets/vendors/simpleParallax/simpleParallax.min.js"></script>
+	<script src="assets/vendors/imagesloaded/imagesloaded.min.js"></script>
+	<script src="assets/vendors/isotope/isotope.js"></script>
+	<script src="assets/vendors/countdown/countdown.min.js"></script>
+	<script src="assets/vendors/jquery-circleType/jquery.circleType.js"></script>
+	<script src="assets/vendors/jquery-lettering/jquery.lettering.min.js"></script>
+  <!-- JQuery -->
+  <script src="js/jquery.min.js"></script>
+
+  <!-- SWIPER JS -->
+  <script src="js/swiper-bundle.min.js"></script>
+
+  <!-- Magnific-Popup JS -->
+  <script src="js/magnific-popup.min.js"></script>
+
+  <!-- Animation -->
+  <script src="js/aos.js"></script>
+
+
+  <!-- Custom Script Files -->
+  <script src="js/script.js"></script> <!-- Custom main script for your website -->
+  <script src="js/scroll-spy.js"></script> <!-- Scroll-spy functionality for navigation elements -->
+  <script src="js/home-slider.js"></script> <!-- Script for the home page slider or slideshow -->
+  <script src="js/gallery.js"></script> <!-- Script for gallery functionality -->
+  <script src="js/counter-up.js"></script> <!-- Script for counting up numbers, e.g., statistics -->
+  <script src="js/testi-slider.js"></script> <!-- Script for testimonial slider -->
+  <script src="js/faqs.js"></script> <!-- Script for managing FAQ Accordion -->
+
+
+  <!-- ==================== Custom Script ==================== -->
+
+  <!-- Contact-Form Script -->
+  <script>
+//     jQuery('#contact-form').on('submit', function(e){
+//     jQuery('#contact-form #submit').html('Please wait');
+//     jQuery('#contact-form #submit').attr('disabled', true);
+    
+//     jQuery.ajax({
+//         url: 'local.php',
+//         type: 'post',
+//         data: jQuery('#contact-form').serialize(),
+//         dataType: 'json', // Expecting a JSON response from PHP
+//         success: function(result){
+//             if(result.status === 'success'){
+//                 // Redirect to thank you page upon success
+//                 window.location.href = 'thankyou.html';
+//             } else {
+//                 // Handle the error case, optionally display the error message
+//                 alert('Error: ' + result.message);
+//                 jQuery('#contact-form #submit').html('Submit');
+//                 jQuery('#contact-form #submit').attr('disabled', false);
+//             }
+//         },
+//         error: function(){
+//             // Handle the AJAX error case
+//             alert('An error occurred while submitting the form.');
+//             jQuery('#contact-form #submit').html('Submit');
+//             jQuery('#contact-form #submit').attr('disabled', false);
+//         }
+//     });
+
+//     e.preventDefault(); // Prevent default form submission
+// });
+
+  </script>
+
+  <!-- INITIALIZING AOS -->
+  <script>
+    AOS.init({
+        delay: 400,
+        duration: 1000
+    })
+  </script>
+
+</body>
+</html>
